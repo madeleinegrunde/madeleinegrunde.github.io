@@ -89,6 +89,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=wzqKsd4AAAAJ"
   email            : mgrunde@cs.washington.edu
   email_text       : "mgrunde at cs.washington.edu"  # plain text shown at the bottom of the sidebar list
+  pronouns         : "she/her"  # shown under the email text
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

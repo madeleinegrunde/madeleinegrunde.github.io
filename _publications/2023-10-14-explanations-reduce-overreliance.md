@@ -1,5 +1,5 @@
 ---
-title: "Explanations can Reduce Overreliance on AI Systems during Decision-Making"
+title: "Explanations Can Reduce Overreliance on AI Systems During Decision-Making"
 date: 2023-10-14
 section: main
 authors:

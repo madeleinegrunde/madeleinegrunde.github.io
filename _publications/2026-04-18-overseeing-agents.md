@@ -1,7 +1,7 @@
 ---
 title: "Overseeing Agents Without Constant Oversight: Challenges and Opportunities"
-date: 2026-02-18
-section: preprint
+date: 2026-04-18
+section: main
 authors:
   - Madeleine Grunde-McLaughlin
   - Hussein Mozannar
@@ -9,7 +9,7 @@ authors:
   - Jingya Chen
   - Saleema Amershi
   - Adam Fourney
-venue: "ArXiv, 2026"
+venue: "Accepted to the ACM Conference on Intelligent User Interfaces, 2027"
 links:
   - name: PDF
     url: https://arxiv.org/pdf/2602.16844

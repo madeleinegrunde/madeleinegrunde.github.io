@@ -7,8 +7,8 @@ authors:
   - Paula Kayongo
   - Madeleine Grunde-McLaughlin
   - Jessica Hullman
-venue: "IEEE InfoVis 2020"
+venue: "IEEE Transactions on Visualization and Computer Graphics, 2020"
 links:
   - name: PDF
-    url: https://arxiv.org/pdf/2008.00142.pdf
+    url: https://ieeexplore.ieee.org/document/9216507/
 ---

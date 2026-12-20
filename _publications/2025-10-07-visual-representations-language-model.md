@@ -1,5 +1,5 @@
 ---
-title: "Visual Representations inside the Language Model"
+title: "Visual Representations Inside the Language Model"
 date: 2025-10-07
 section: main
 authors:

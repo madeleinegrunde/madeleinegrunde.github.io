@@ -1,5 +1,5 @@
 ---
-title: "Magentic-ui: Towards human-in-the-loop agentic systems"
+title: "Magentic-ui: Towards Human-in-the-Loop Agentic Systems"
 date: 2025-07-30
 section: preprint
 authors:

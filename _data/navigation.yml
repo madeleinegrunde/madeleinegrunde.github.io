@@ -11,6 +11,10 @@ main:
     url: /_pages/CV.pdf
     new_tab: true
 
+  - title: "Research<br>Statement"
+    url: /_pages/Research_Statement.pdf
+    new_tab: true
+
   # Not currently shown -- uncomment to re-enable.
   #- title: "Talks"
   #  url: /talks/
