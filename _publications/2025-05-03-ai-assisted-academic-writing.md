@@ -1,5 +1,5 @@
 ---
-title: "Towards AI-assisted academic writing"
+title: "Towards AI-Assisted Academic Writing"
 date: 2025-05-03
 section: preprint
 authors:
